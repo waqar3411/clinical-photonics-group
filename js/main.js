@@ -389,3 +389,125 @@ if (document.readyState === "loading") {
 } else {
     highlightActivePage();
 }
+
+/* =========================================
+          MOBILE FLOATING MENU
+========================================== */
+
+function initMobileMenu() {
+
+    const header = document.querySelector(".inline-header");
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector("#main-nav");
+
+    if (!header || !menuToggle || !navigation) return;
+
+    const menuIcon = menuToggle.querySelector("i");
+    const menuText = menuToggle.querySelector(".menu-label");
+
+    const mobileScreen = window.matchMedia(
+        "(max-width: 900px)"
+    );
+
+    menuToggle.hidden = false;
+
+
+    // Open or close menu
+
+    function setMenu(open) {
+
+        menuToggle.setAttribute(
+            "aria-expanded",
+            String(open)
+        );
+
+        if (menuIcon) {
+            menuIcon.className = open
+                ? "fa-solid fa-xmark"
+                : "fa-solid fa-bars";
+        }
+
+        if (menuText) {
+            menuText.textContent = open
+                ? "Close"
+                : "Menu";
+        }
+
+    }
+
+
+    // Initially keep menu closed
+
+    setMenu(false);
+
+
+    // Toggle menu on button click
+
+    // menuToggle.addEventListener("click", () => {
+
+    //     const isOpen =
+    //         menuToggle.getAttribute("aria-expanded") === "true";
+
+    //     setMenu(!isOpen);
+
+    // });
+
+
+    // Close menu when a navigation link is selected
+
+    navigation.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", () => {
+            setMenu(false);
+        });
+
+    });
+
+
+    // Close menu when clicking outside the header
+
+    document.addEventListener("click", event => {
+
+        if (!header.contains(event.target)) {
+            setMenu(false);
+        }
+
+    });
+
+
+    // Close menu using Escape key
+
+    document.addEventListener("keydown", event => {
+
+        if (
+            event.key === "Escape" &&
+            menuToggle.getAttribute("aria-expanded") === "true"
+        ) {
+            setMenu(false);
+            menuToggle.focus();
+        }
+
+    });
+
+
+    // Reset menu when switching to desktop
+
+    mobileScreen.addEventListener("change", () => {
+        setMenu(false);
+    });
+
+}
+
+
+if (document.readyState === "loading") {
+
+    document.addEventListener(
+        "DOMContentLoaded",
+        initMobileMenu
+    );
+
+} else {
+
+    initMobileMenu();
+
+}

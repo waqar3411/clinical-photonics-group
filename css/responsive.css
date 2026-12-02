@@ -546,3 +546,241 @@
     }
 
 }
+
+/* =========================================
+        MOBILE FLOATING GLASS NAVIGATION
+========================================== */
+
+@media (max-width: 900px) {
+
+    /* Main header */
+
+    .inline-header {
+        position: relative;
+        z-index: 1000;
+        overflow: visible;
+    }
+
+
+    /* Compact header row */
+
+    .inline-header .brand-row {
+        position: relative;
+
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+
+        min-height: 75px;
+        padding: 10px 0;
+        box-sizing: border-box;
+    }
+
+
+    /* Mobile logo */
+
+    .inline-header .brand img {
+        width: 140px;
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* Rounded Menu button */
+
+    .inline-header .menu-toggle:not([hidden]) {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        gap: 10px;
+        padding: 11px 18px;
+
+        background: rgba(255, 255, 255, 0.9);
+        color: #123044;
+
+        border: 1px solid rgba(18, 48, 68, 0.12);
+        border-radius: 30px;
+
+        font-size: 14px;
+        font-weight: 600;
+
+        box-shadow: 0 3px 12px rgba(18, 48, 68, 0.08);
+
+        cursor: pointer;
+        flex-shrink: 0;
+    }
+
+
+    /* Menu button icon */
+
+    .inline-header .menu-toggle i {
+        font-size: 17px;
+        color: #176b75;
+    }
+
+
+    /* Floating navigation container */
+
+    .inline-header #main-nav {
+        display: none !important;
+
+        position: absolute;
+
+        inset: calc(100% + 10px) 0 auto 0;
+
+        width: 100%;
+        max-width: none;
+
+        margin: 0;
+        padding: 12px;
+
+        background: rgba(247, 252, 252, 0.96);
+
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+
+        border: 1px solid rgba(255, 255, 255, 0.8);
+        border-radius: 18px;
+
+        box-shadow:
+            0 12px 40px rgba(18, 48, 68, 0.20);
+
+        box-sizing: border-box;
+
+        z-index: 1100;
+        transform: none;
+        visibility: visible;
+        opacity: 1;
+    }
+
+
+    /* Display menu when button is clicked */
+
+    .inline-header
+    .menu-toggle[aria-expanded="true"] ~ #main-nav {
+        display: block !important;
+        animation: mobileMenuOpen 0.25s ease-out;
+    }
+
+
+    /* Navigation layout */
+
+    .inline-header .nav-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        width: 100%;
+        gap: 5px;
+        padding: 0;
+    }
+
+
+    /* Navigation links */
+
+    .inline-header #main-nav a {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+
+        width: 100%;
+        gap: 15px;
+        padding: 16px 18px;
+
+        font-size: 15px;
+        font-weight: 500;
+
+        color: #123044;
+        background: transparent;
+
+        border-radius: 10px;
+        box-sizing: border-box;
+
+        text-align: left;
+        text-decoration: none;
+    }
+
+
+    /* Scientific navigation icons */
+
+    .inline-header #main-nav a i {
+        width: 25px;
+
+        font-size: 21px;
+        text-align: center;
+        color: #176b75;
+
+        flex-shrink: 0;
+    }
+
+
+    /* Small arrow on right-hand side */
+
+    .inline-header #main-nav a::after {
+        content: "↗";
+
+        display: block;
+        position: static;
+
+        width: auto;
+        height: auto;
+
+        margin-left: auto;
+
+        font-size: 17px;
+        font-weight: 400;
+        color: #176b75;
+
+        background: none;
+        transform: none;
+    }
+
+
+    /* Active navigation page */
+
+    .inline-header #main-nav a[aria-current="page"] {
+        background: #dcefeb;
+        color: #176b75;
+        font-weight: 600;
+    }
+
+
+    /* Hover effect */
+
+    .inline-header #main-nav a:hover {
+        background: #e8f3f6;
+        color: #176b75;
+    }
+
+}
+
+
+/* Opening animation */
+
+@keyframes mobileMenuOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@media (max-width: 900px) and
+       (prefers-reduced-motion: reduce) {
+
+    .inline-header #main-nav {
+        animation: none !important;
+    }
+
+}
