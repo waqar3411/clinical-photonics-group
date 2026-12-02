@@ -94,6 +94,18 @@
     }
 }
 
+/* People page banner - Large desktop screens */
+
+@media (min-width: 1600px) {
+
+    .people-banner {
+        min-height: 500px;
+        background-size: cover;
+        background-position: center 30%;
+    }
+
+}
+
 /* Homepage Banner - Mobile View */
 
 @media (max-width: 768px) {
