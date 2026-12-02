@@ -40,38 +40,103 @@
 
 
 @media (max-width: 768px) {
+
     .people-banner {
-        display: block;
-        background-image: none;
-        background-color: #123044;
-        min-height: auto;
-        padding: 0;
-    }
-
-    .people-banner::before {
-        content: "";
-        display: block;
-        width: 100%;
-        aspect-ratio: 16 / 9;
-
         background-image:
-            url("../images/banners/people-banner.jpg");
+            linear-gradient(
+                rgba(18, 48, 68, 0.4),
+                rgba(18, 48, 68, 0.4)
+            ),
+            url("../images/banners/group_img.jpg");
 
         background-size: contain;
         background-position: center;
         background-repeat: no-repeat;
+        background-color: #123044;
+
+        width: 100%;
+        aspect-ratio: 12 / 9;
+        min-height: 0;
+        padding: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .people-banner::before {
+        display: none;
     }
 
     .people-banner .wrap {
-        padding: 25px 20px;
+        padding: 10px 15px;
     }
 
     .people-banner h1 {
-        font-size: 32px;
+        font-size: 26px;
+        margin: 5px 0;
+    }
+
+    .people-banner .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .people-banner .divider {
+        width: 40px;
+        margin: 8px auto;
     }
 
     .people-banner-description {
-        font-size: 15px;
-        line-height: 1.6;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+}
+
+/* Homepage Banner - Mobile View */
+
+@media (max-width: 768px) {
+
+    .hero {
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-color: #123044;
+
+        width: 100%;
+        aspect-ratio: 12 / 9;
+        min-height: 0;
+        padding: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero .wrap {
+        padding: 15px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+        line-height: 1.2;
+        margin-bottom: 10px;
+    }
+
+    .hero p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .hero .eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero .button {
+        font-size: 11px;
+        padding: 8px 12px;
     }
 }
