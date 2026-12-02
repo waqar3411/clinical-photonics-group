@@ -16,174 +16,635 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-
     <!-- =================================
            WEBSITE HEADER
         ================================== -->
 
-        <header class="site-header inline-header">
+    <header class="site-header inline-header">
+      <div class="wrap brand-row">
+        <!-- Website Logo -->
 
-            <div class="wrap brand-row">
+        <a class="brand" href="index.html">
+          <img src="images/logo/logo_.png" alt="Clinical Photonics Group" />
+        </a>
 
-                <!-- Website Logo -->
+        <!-- Mobile Menu Button -->
 
-                <a class="brand" href="index.html">
-                    <img
-                        src="images/logo/logo_.png"
-                        alt="Clinical Photonics Group"
-                    />
-                </a>
+        <button
+          class="menu-toggle"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          hidden
+        >
+          <span aria-hidden="true">☰</span>
+          Menu
+        </button>
 
-                <!-- Mobile Menu Button -->
+        <!-- Navigation Menu -->
 
-                <button
-                    class="menu-toggle"
-                    aria-controls="main-nav"
-                    aria-expanded="false"
-                    hidden
-                >
-                    <span aria-hidden="true">☰</span>
-                    Menu
-                </button>
+        <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+          <div class="nav-inner">
+            <a href="index.html" > Home </a>
 
-                <!-- Navigation Menu -->
+            <a href="research.html">Research</a>
 
-                <nav
-                    class="site-nav"
-                    id="main-nav"
-                    aria-label="Main navigation"
-                >
-                    <div class="nav-inner">
+            <a href="people.html">People</a>
 
-                        <a href="index.html" aria-current="page">
-                            Home
-                        </a>
+            <a href="opportunities.html">Opportunities</a>
 
-                        <a href="research.html">Research</a>
-
-                        <a href="people.html">People</a>
-
-                        <a href="opportunities.html">Opportunities</a>
-
-                        <a href="contact.html">Contact</a>
-
-                    </div>
-                </nav>
-
-            </div>
-
-        </header>
+            <a href="contact.html">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
     <main id="main">
-      <section class="page-banner">
+      <section class="page-banner research-banner">
         <div class="wrap">
           <p class="eyebrow">Clinical Photonics Group</p>
-          <h1>Our research</h1>
+
+          <h1>Our Research Projects</h1>
+
           <span class="divider" aria-hidden="true"></span>
-          <p>Exploring light-based technologies for healthcare.</p>
+
+          <p class="research-banner-description">
+            Advancing clinical technologies through photonics, imaging and
+            artificial intelligence.
+          </p>
         </div>
       </section>
-      <section class="section">
+      <!-- =========================================
+             RESEARCH PROJECTS
+========================================== -->
+
+      <section class="research-portfolio">
         <div class="wrap">
-          <div class="split research-detail" id="ablation">
-            <img
-              class="feature-image"
-              src="images/research/ablation.svg"
-              alt="Illustration of Optical tissue ablation"
-              width="800"
-              height="480"
-            />
-            <div>
-              <h2>Optical tissue ablation</h2>
-              <span class="divider" aria-hidden="true"></span>
-              <p>
-                Investigating optical approaches to treatment and monitoring of
-                tissue response.
-              </p>
-              <p class="draft-note">
-                Add the group's specific research objectives, methods and
-                approved examples here.
-              </p>
-              <a class="text-link" href="projects.html">Related projects →</a>
-            </div>
+          <!-- <div class="research-section-heading">
+            <h2>Our Research Projects</h2>
+
+            <span class="divider" aria-hidden="true"></span>
+
+            <p>
+              Advancing clinical technologies through photonics, imaging and
+              artificial intelligence.
+            </p>
+          </div> -->
+
+          <!-- ==============================
+                 PROJECT CARDS
+        =============================== -->
+
+          <div class="research-project-grid">
+            <!-- SensABLATE Card -->
+
+            <article class="research-project-card">
+              <div class="project-cover project-media">
+                <span> SensABLATE Cover Image </span>
+
+                <img
+                  data-src="images/projects/sensAblate.png"
+                  alt="SensABLATE research project"
+                  hidden
+                />
+              </div>
+
+              <div class="project-card-content">
+                <p class="project-category">Oncology · Clinical Photonics</p>
+
+                <h3>SensABLATE</h3>
+
+                <h4>
+                  AI-Enabled Optical Imaging for Precision Lung Cancer Treatment
+                </h4>
+
+                <p class="project-summary">
+                  Developing intelligent optical imaging and AI technologies for
+                  real-time assessment of tissue viability during lung cancer
+                  treatment.
+                </p>
+
+                <div class="project-meta">
+                  <p>
+                    <strong>Status:</strong>
+                    <span class="project-status"> Ongoing </span>
+                  </p>
+
+                  <p>
+                    <strong>Funded by:</strong>
+                    Disruptive Technologies Innovation Fund (DTIF)
+                  </p>
+                </div>
+
+                <button
+                  type="button"
+                  class="project-expand-btn"
+                  data-project-toggle
+                  aria-expanded="false"
+                  aria-controls="sensablate-details"
+                >
+                  <span data-toggle-label> Explore Project </span>
+                </button>
+              </div>
+            </article>
+
+            <!-- DEEP-VIEW Card -->
+
+            <article class="research-project-card">
+              <div class="project-cover project-media">
+                <span> DEEP-VIEW Cover Image </span>
+
+                <img
+                  data-src="images/projects/deepView.png"
+                  alt="DEEP-VIEW research project"
+                  hidden
+                />
+              </div>
+
+              <div class="project-card-content">
+                <p class="project-category">Cardiology · Biomedical Imaging</p>
+
+                <h3>DEEP-VIEW</h3>
+
+                <h4>Real-Time Optical Imaging for Cardiac Ablation</h4>
+
+                <p class="project-summary">
+                  Developing a miniaturised, catheter-compatible optical imaging
+                  platform for real-time assessment of tissue response during
+                  cardiac ablation.
+                </p>
+
+                <div class="project-meta">
+                  <p>
+                    <strong>Status:</strong>
+                    <span class="project-status"> Ongoing </span>
+                  </p>
+
+                  <p>
+                    <strong>Funded by:</strong>
+                    ARC Hub for Health Tech Translational Research Programme
+                  </p>
+                </div>
+
+                <button
+                  type="button"
+                  class="project-expand-btn"
+                  data-project-toggle
+                  aria-expanded="false"
+                  aria-controls="deep-view-details"
+                >
+                  <span data-toggle-label> Explore Project </span>
+                </button>
+              </div>
+            </article>
           </div>
-        </div>
-      </section>
-      <section class="section section-tint">
-        <div class="wrap">
-          <div class="split research-detail" id="imaging">
-            <img
-              class="feature-image"
-              src="images/research/imaging.svg"
-              alt="Illustration of Hyperspectral imaging"
-              width="800"
-              height="480"
-            />
-            <div>
-              <h2>Hyperspectral imaging</h2>
-              <span class="divider" aria-hidden="true"></span>
-              <p>
-                Exploring wavelength-resolved images for tissue
-                characterisation.
-              </p>
-              <p class="draft-note">
-                Add the group's specific research objectives, methods and
-                approved examples here.
-              </p>
-              <a class="text-link" href="projects.html">Related projects →</a>
+
+          <!-- =====================================
+              SensABLATE EXPANDED SECTION
+        ====================================== -->
+
+          <section
+            class="project-details"
+            id="sensablate-details"
+            aria-labelledby="sensablate-heading"
+            hidden
+          >
+            <div class="project-details-header">
+              <div>
+                <p class="project-category">Project Overview</p>
+
+                <h2 id="sensablate-heading" tabindex="-1">SensABLATE</h2>
+
+                <p class="project-subtitle">
+                  AI-Enabled Optical Imaging for Precision Lung Cancer Treatment
+                </p>
+              </div>
+
+              <button
+                class="project-close-btn"
+                type="button"
+                data-project-close
+                aria-label="Close SensABLATE project"
+              >
+                &times;
+              </button>
             </div>
-          </div>
-        </div>
-      </section>
-      <section class="section">
-        <div class="wrap">
-          <div class="split research-detail" id="spectroscopy">
-            <img
-              class="feature-image"
-              src="images/research/spectroscopy.svg"
-              alt="Illustration of Spectroscopy &amp; fibre optics"
-              width="800"
-              height="480"
-            />
-            <div>
-              <h2>Spectroscopy &amp; fibre optics</h2>
-              <span class="divider" aria-hidden="true"></span>
-              <p>
-                Using light–tissue interactions and optical sensing to
-                investigate tissue properties.
-              </p>
-              <p class="draft-note">
-                Add the group's specific research objectives, methods and
-                approved examples here.
-              </p>
-              <a class="text-link" href="projects.html">Related projects →</a>
+
+            <span class="divider" aria-hidden="true"></span>
+
+            <!-- Description and Gallery -->
+
+            <div class="project-details-grid">
+              <!-- Project Description -->
+
+              <div class="project-description">
+                <h3>About the Project</h3>
+
+                <p>
+                  SensABLATE is a major research and innovation programme
+                  bringing together academic, clinical and industry partners to
+                  develop advanced technologies for more precise and
+                  personalised lung cancer treatment.
+                </p>
+
+                <h3>Research Objectives</h3>
+
+                <p>
+                  The project aims to develop an intelligent, intraoperative
+                  decision-support platform combining advanced optical imaging
+                  with artificial intelligence (AI) to assess tissue viability
+                  in real time during cancer treatment.
+                </p>
+
+                <p>
+                  By providing clinicians with immediate information about
+                  tissue response and treatment effectiveness, the platform aims
+                  to support more accurate treatment delivery, improve
+                  decision-making during procedures and reduce the likelihood of
+                  incomplete treatment.
+                </p>
+
+                <h3>Research Approach and Clinical Translation</h3>
+
+                <p>
+                  The research integrates optical imaging, photonics, AI-based
+                  image analysis and medical technology development, with a
+                  strong focus on translating laboratory innovations into
+                  clinically relevant solutions.
+                </p>
+
+                <p>
+                  The ATU Clinical Photonics Group leads the development of
+                  optical imaging technologies and prototype systems, working
+                  closely with clinical and industry partners towards
+                  preclinical validation and future clinical application.
+                </p>
+              </div>
+
+              <!-- Interactive Image Gallery -->
+
+              <div class="project-gallery">
+                <figure class="project-gallery-main">
+                  <div class="project-media project-main-media">
+                    <span> Project Image Placeholder </span>
+
+                    <img
+                      class="project-main-image"
+                      alt="SensABLATE project image"
+                      hidden
+                    />
+                  </div>
+
+                  <figcaption class="project-image-caption">
+                    Experimental setup
+                  </figcaption>
+                </figure>
+
+                <!-- Gallery Thumbnails -->
+
+                <div class="project-thumbnails">
+                  <button
+                    type="button"
+                    class="project-thumbnail"
+                    data-photo="images/projects/Exp_setup.jpg"
+                    data-caption="Experimental setup"
+                    aria-pressed="true"
+                  >
+                    <span class="project-media thumbnail-media">
+                      <span>01</span>
+                      <img alt="" hidden />
+                    </span>
+
+                    <span>Experimental Setup</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="project-thumbnail"
+                    data-photo="images/projects/optical_img.jpg"
+                    data-caption="Optical imaging and tissue characterisation"
+                    aria-pressed="false"
+                  >
+                    <span class="project-media thumbnail-media">
+                      <span>02</span>
+                      <img alt="" hidden />
+                    </span>
+
+                    <span>Optical Imaging</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="project-thumbnail"
+                    data-photo="images/projects/proto_img.jpg"
+                    data-caption="Optical imaging prototype system"
+                    aria-pressed="false"
+                  >
+                    <span class="project-media thumbnail-media">
+                      <span>03</span>
+                      <img alt="" hidden />
+                    </span>
+
+                    <span>Prototype System</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="project-thumbnail"
+                    data-photo="images/projects/sensAblate_AI.png"
+                    data-caption="AI-assisted data and image analysis"
+                    aria-pressed="false"
+                  >
+                    <span class="project-media thumbnail-media">
+                      <span>04</span>
+                      <img alt="" hidden />
+                    </span>
+
+                    <span>AI Analysis</span>
+                  </button>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-      </section>
-      <section class="section section-tint">
-        <div class="wrap">
-          <div class="split research-detail" id="ai">
-            <img
-              class="feature-image"
-              src="images/research/ai.svg"
-              alt="Illustration of AI &amp; computational imaging"
-              width="800"
-              height="480"
-            />
-            <div>
-              <h2>AI &amp; computational imaging</h2>
-              <span class="divider" aria-hidden="true"></span>
-              <p>
-                Developing data-driven approaches for analysis of optical and
-                biomedical data.
-              </p>
-              <p class="draft-note">
-                Add the group's specific research objectives, methods and
-                approved examples here.
-              </p>
-              <a class="text-link" href="projects.html">Related projects →</a>
+
+            <!-- Research Technologies -->
+
+            <div class="project-extra-section">
+              <h3>Research Technologies</h3>
+
+              <div class="project-technologies">
+                <span>Optical Imaging</span>
+                <span>Photonics</span>
+                <span>Artificial Intelligence</span>
+                <span>Biomedical Engineering</span>
+                <span>Clinical Translation</span>
+              </div>
             </div>
-          </div>
+
+            <!-- Funding and Collaborators -->
+
+            <div class="project-extra-section">
+              <h3>Funding &amp; Collaboration</h3>
+
+              <p>
+                Funded by the Disruptive Technologies Innovation Fund (DTIF).
+              </p>
+
+              <div class="project-partners">
+                <div class="project-partner">
+                  <img
+                    src="images/logo/ATU.jpeg"
+                    alt="Atlantic Technological University (ATU)"
+                  />
+                </div>
+
+                <div class="project-partner">
+                  <img
+                    src="images/logo/DTIF.png"
+                    alt="Disruptive Technologies Innovation Fund (DTIF)"
+                  />
+                </div>
+
+                <!-- <div class="project-partner">
+                  <img
+                    src="images/logo/project_partners_logo.png"
+                    alt="Project Partners"
+                  />
+                </div> -->
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="project-collapse-btn"
+              data-project-close
+            >
+              Collapse Project ↑
+            </button>
+          </section>
+
+          <!-- =====================================
+               DEEP-VIEW EXPANDED SECTION
+        ====================================== -->
+
+          <section
+            class="project-details"
+            id="deep-view-details"
+            aria-labelledby="deep-view-heading"
+            hidden
+          >
+            <div class="project-details-header">
+              <div>
+                <p class="project-category">Project Overview</p>
+
+                <h2 id="deep-view-heading" tabindex="-1">DEEP-VIEW</h2>
+
+                <p class="project-subtitle">
+                  Real-Time Optical Imaging for Cardiac Ablation
+                </p>
+              </div>
+
+              <button
+                type="button"
+                class="project-close-btn"
+                data-project-close
+                aria-label="Close DEEP-VIEW project"
+              >
+                &times;
+              </button>
+            </div>
+
+            <span class="divider" aria-hidden="true"></span>
+
+            <div class="project-details-grid">
+              <!-- Project Description -->
+
+              <div class="project-description">
+                <h3>About the Project</h3>
+
+                <p>
+                  DEEP-VIEW aims to develop a miniaturised, catheter-compatible
+                  optical imaging platform to improve the assessment of tissue
+                  response during cardiac ablation procedures.
+                </p>
+
+                <h3>Research Objectives</h3>
+
+                <p>
+                  The project combines advanced multiphoton microscopy,
+                  hyperspectral imaging (HSI) and AI to provide real-time
+                  information about tissue viability and lesion formation.
+                </p>
+
+                <p>
+                  By enabling optical assessment of the treated tissue, the
+                  technology aims to help clinicians evaluate ablation
+                  effectiveness and support more informed decisions during
+                  cardiac procedures.
+                </p>
+
+                <h3>Research Approach and Clinical Collaboration</h3>
+
+                <p>
+                  Led by the Clinical Photonics Group at ATU, in collaboration
+                  with clinical partners at the Royal College of Surgeons in
+                  Ireland (RCSI) and the Mater Hospital, the project will focus
+                  on prototype development, miniaturisation, system integration
+                  and preclinical validation.
+                </p>
+
+                <h3>Commercialisation and Clinical Translation</h3>
+
+                <p>
+                  Alongside the technical development, DEEP-VIEW has a strong
+                  commercialisation focus, including engagement with medical
+                  device manufacturers, assessment of intellectual property and
+                  regulatory requirements, and development of a route-to-market
+                  strategy.
+                </p>
+
+                <p>
+                  The project aims to progress the technology towards a
+                  clinically relevant prototype and future commercial
+                  translation.
+                </p>
+              </div>
+
+              <!-- Interactive Image Gallery -->
+
+              <div class="project-gallery">
+                <figure class="project-gallery-main">
+                  <div class="project-media project-main-media">
+                    <span> Project Image Placeholder </span>
+
+                    <img
+                      class="project-main-image"
+                      alt="DEEP-VIEW project image"
+                      hidden
+                    />
+                  </div>
+
+                  <figcaption class="project-image-caption">
+                    Optical imaging system
+                  </figcaption>
+                </figure>
+
+                <div class="project-thumbnails">
+                  <button
+                    type="button"
+                    class="project-thumbnail"
+                    data-photo="images/projects/deep-view/setup.jpg"
+                    data-caption="Optical imaging system"
+                    aria-pressed="true"
+                  >
+                    <span class="project-media thumbnail-media">
+                      <span>01</span>
+                      <img alt="" hidden />
+                    </span>
+
+                    <span>Optical System</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="project-thumbnail"
+                    data-photo="images/projects/deep-view/imaging.jpg"
+                    data-caption="Advanced optical tissue imaging"
+                    aria-pressed="false"
+                  >
+                    <span class="project-media thumbnail-media">
+                      <span>02</span>
+                      <img alt="" hidden />
+                    </span>
+
+                    <span>Tissue Imaging</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="project-thumbnail"
+                    data-photo="images/projects/deep-view/prototype.jpg"
+                    data-caption="Catheter-compatible prototype development"
+                    aria-pressed="false"
+                  >
+                    <span class="project-media thumbnail-media">
+                      <span>03</span>
+                      <img alt="" hidden />
+                    </span>
+
+                    <span>Catheter Prototype</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="project-thumbnail"
+                    data-photo="images/projects/deep-view/integration.jpg"
+                    data-caption="Optical system integration and development"
+                    aria-pressed="false"
+                  >
+                    <span class="project-media thumbnail-media">
+                      <span>04</span>
+                      <img alt="" hidden />
+                    </span>
+
+                    <span>System Integration</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Research Technologies -->
+
+            <div class="project-extra-section">
+              <h3>Research Technologies</h3>
+
+              <div class="project-technologies">
+                <span>Multiphoton Microscopy</span>
+                <span>Hyperspectral Imaging</span>
+                <span>Artificial Intelligence</span>
+                <span>Optical Miniaturisation</span>
+                <span>Cardiac Ablation</span>
+                <span>Medical Device Development</span>
+              </div>
+            </div>
+
+            <!-- Funding and Collaborators -->
+
+            <div class="project-extra-section">
+              <h3>Funding &amp; Collaboration</h3>
+
+              <p>
+                Funded by the ARC Hub for Health Tech Translational Research
+                Programme.
+              </p>
+
+              <div class="project-partners">
+                <div class="project-partner">
+                  <img
+                    src="images/logo/ATU.jpeg"
+                    alt="Atlantic Technological University (ATU)"
+                  />
+                </div>
+
+                <div class="project-partner">
+                  <img src="images/logo/sfi.png" alt="SFI" />
+                </div>
+
+                <div class="project-partner">
+                  <img src="images/logo/rcsi.jpeg" alt="RCSI" />
+                </div>
+
+                <div class="project-partner">
+                  <img src="images/logo/mth.jpg" alt="Mater Hospital" />
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="project-collapse-btn"
+              data-project-close
+            >
+              Collapse Project ↑
+            </button>
+          </section>
         </div>
       </section>
     </main>

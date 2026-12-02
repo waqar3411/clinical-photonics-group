@@ -154,10 +154,10 @@ p {
   text-decoration: none;
 }
 .site-nav a:hover,
-.site-nav a[aria-current="page"] {
+.site-nav a[] {
   color: var(--teal-dark);
 }
-.site-nav a[aria-current="page"]::after {
+.site-nav a[]::after {
   content: "";
   position: absolute;
   height: 3px;
@@ -864,13 +864,851 @@ p {
 }
 
 .inline-header .site-nav a:hover,
-.inline-header .site-nav a[aria-current="page"] {
+.inline-header .site-nav a[] {
     color: #176b75;
 }
 
-.inline-header .site-nav a[aria-current="page"]::after {
+.inline-header .site-nav a[]::after {
     background: #176b75;
 }
 
 
 
+.status-ongoing {
+    background-color: #e6f4ea;
+    color: #187438;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* =========================================
+             RESEARCH PORTFOLIO
+========================================== */
+
+.research-portfolio {
+    padding: 40px 0 60px;
+    background: #f1f5f8;
+}
+
+.research-portfolio [hidden] {
+    display: none !important;
+}
+
+.research-section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.research-section-heading h2 {
+    color: #123044;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.research-section-heading .divider {
+    margin: 15px auto;
+}
+
+.research-section-heading p {
+    color: #526779;
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+
+/* =========================================
+                PROJECT GRID
+========================================== */
+
+.research-project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+.research-project-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+
+    background: #ffffff;
+    border: 1px solid #dfe7ec;
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(18, 48, 68, 0.06);
+    transition: box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.research-project-card:hover {
+    box-shadow: 0 8px 25px rgba(18, 48, 68, 0.12);
+    border-color: #218d99;
+}
+
+
+/* =========================================
+              IMAGE PLACEHOLDERS
+========================================== */
+
+.project-media {
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #e8f3f6,
+        #cbdfe8
+    );
+
+    color: #526779;
+    text-align: center;
+}
+
+.project-media img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    background-color: #e8f3f6;
+}
+
+.project-cover {
+    width: contain;
+    aspect-ratio: 16 / 9;
+}
+.project-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    background-color: #ffffff;
+}
+
+.project-cover > span {
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+              PROJECT CARD CONTENT
+========================================== */
+
+.project-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    padding: 28px;
+}
+
+.project-category {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    font-weight: 600;
+    color: #176b75;
+
+    margin: 0 0 10px;
+}
+
+.project-card-content h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #123044;
+
+    margin: 0 0 10px;
+}
+
+.project-card-content h4 {
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 600;
+    color: #123044;
+
+    margin: 0 0 15px;
+}
+
+.project-summary {
+    color: #526779;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+/* Funding and Status */
+
+.project-meta {
+    margin-top: auto;
+    border-top: 1px solid #e2e8f0;
+    padding: 16px 0;
+}
+
+.project-meta p {
+    color: #526779;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 5px 0;
+}
+
+.project-status {
+    display: inline-block;
+
+    background: #e6f4ea;
+    color: #187438;
+
+    padding: 3px 10px;
+    border-radius: 4px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+              EXPLORE PROJECT BUTTON
+========================================== */
+
+.project-expand-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    padding: 13px 20px;
+
+    background: #176b75;
+    border: 1px solid #176b75;
+    border-radius: 5px;
+
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.project-expand-btn::after {
+    content: "+";
+    font-size: 22px;
+    line-height: 1;
+    font-weight: 400;
+}
+
+.project-expand-btn:hover,
+.project-expand-btn[aria-expanded="true"] {
+    background: #123044;
+    border-color: #123044;
+}
+
+.project-expand-btn[aria-expanded="true"]::after {
+    content: "−";
+}
+
+
+/* =========================================
+              EXPANDED PROJECT PANEL
+========================================== */
+
+.project-details {
+    background: #ffffff;
+
+    border: 1px solid #dfe7ec;
+    border-top: 4px solid #218d99;
+    border-radius: 10px;
+
+    padding: 40px;
+    margin-top: 35px;
+
+    box-shadow: 0 5px 20px rgba(18, 48, 68, 0.08);
+
+    scroll-margin-top: 120px;
+}
+
+.project-details:not([hidden]) {
+    animation: projectReveal 0.35s ease-out;
+}
+
+@keyframes projectReveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Expanded Header */
+
+.project-details-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.project-details-header h2 {
+    color: #123044;
+    font-size: 36px;
+
+    margin: 5px 0 10px;
+}
+
+.project-subtitle {
+    font-size: 18px;
+    color: #526779;
+}
+
+.project-close-btn {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #f1f5f8;
+    color: #123044;
+
+    font-size: 26px;
+    cursor: pointer;
+
+    transition: background 0.3s ease,
+                color 0.3s ease;
+}
+
+.project-close-btn:hover {
+    background: #123044;
+    color: #ffffff;
+}
+
+
+/* =========================================
+          PROJECT DESCRIPTION AND GALLERY
+========================================== */
+
+.project-details-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.15fr)
+        minmax(0, 0.85fr);
+
+    gap: 40px;
+    align-items: start;
+
+    margin-top: 30px;
+}
+
+.project-description h3 {
+    color: #123044;
+    font-size: 20px;
+    line-height: 1.4;
+
+    margin: 25px 0 12px;
+}
+
+.project-description h3:first-child {
+    margin-top: 0;
+}
+
+.project-description p {
+    color: #526779;
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+
+/* =========================================
+           INTERACTIVE IMAGE GALLERY
+========================================== */
+
+.project-gallery {
+    min-width: 0;
+}
+
+.project-gallery-main {
+    margin: 0 0 18px;
+
+    background: #f1f5f8;
+    border: 1px solid #dfe7ec;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.project-main-media {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+}
+
+.project-main-media img {
+    object-fit: contain;
+}
+
+.project-image-caption {
+    padding: 14px 10px;
+
+    color: #526779;
+    font-size: 13px;
+    text-align: center;
+}
+
+
+/* Gallery Thumbnails */
+
+.project-thumbnails {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.project-thumbnail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding: 6px;
+
+    background: #ffffff;
+    border: 2px solid #dfe7ec;
+    border-radius: 6px;
+
+    font-family: inherit;
+    font-size: 12px;
+    color: #123044;
+    text-align: center;
+
+    cursor: pointer;
+    transition: border-color 0.3s ease,
+                background 0.3s ease;
+}
+
+.thumbnail-media {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 3px;
+}
+
+.thumbnail-media > span {
+    font-size: 26px;
+    color: #176b75;
+    font-weight: 600;
+}
+
+.project-thumbnail:hover {
+    border-color: #218d99;
+}
+
+.project-thumbnail[aria-pressed="true"] {
+    border-color: #218d99;
+    background: #e8f3f6;
+}
+
+
+/* =========================================
+              RESEARCH TECHNOLOGIES
+========================================== */
+
+.project-extra-section {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.project-extra-section h3 {
+    color: #123044;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.project-extra-section p {
+    color: #526779;
+    font-size: 15px;
+}
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project-technologies span {
+    display: inline-block;
+
+    padding: 8px 15px;
+
+    background: #e8f3f6;
+    border: 1px solid #d3e6e9;
+    border-radius: 4px;
+
+    color: #176b75;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+               FUNDING AND PARTNERS
+========================================== */
+
+.project-partners {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(130px, 1fr)
+    );
+
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.project-partner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 160px;
+    padding: 15px;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.project-partner img {
+    width: 100%;
+    max-width: 280px;
+    height: 125px;
+    object-fit: contain;
+}
+
+/* =========================================
+              COLLAPSE PROJECT BUTTON
+========================================== */
+
+.project-collapse-btn {
+    display: block;
+
+    margin: 30px auto 0;
+    padding: 10px 24px;
+
+    background: transparent;
+    border: 1px solid #176b75;
+    border-radius: 5px;
+
+    color: #176b75;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background 0.3s ease,
+                color 0.3s ease;
+}
+
+.project-collapse-btn:hover {
+    background: #176b75;
+    color: #ffffff;
+}
+
+
+/* Keyboard Accessibility */
+
+.research-portfolio button:focus-visible {
+    outline: 3px solid #218d99;
+    outline-offset: 3px;
+}
+
+
+/* Respect Reduced Motion Preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .research-portfolio *,
+    .research-portfolio *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* =========================================
+              RESEARCH PAGE BANNER
+========================================== */
+
+.research-banner {
+        background-image:
+        linear-gradient(
+            rgba(18, 48, 68, 0.3),
+            rgba(18, 48, 68, 0.3)
+        ),
+        url("../images/banners/research_banner.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 450px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+}
+
+.research-banner .wrap {
+    width: 100%;
+}
+
+.research-banner h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 10px 0 15px;
+    
+}
+
+.research-banner .eyebrow {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #a6dce1;
+}
+
+.research-banner .divider {
+    width: 60px;
+    height: 3px;
+    background-color: #67bfc7;
+    margin: 15px auto 20px;
+}
+
+
+.research-banner-description {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Active navigation underline */
+
+.site-nav a {
+    position: relative;
+}
+
+.site-nav a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+
+    background-color: #176b75;
+
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.site-nav a:hover::after,
+.site-nav a[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+.site-nav a[aria-current="page"] {
+    color: #176b75;
+    font-weight: 600;
+}
+
+/* =========================================
+                 OUR APPROACH
+========================================== */
+
+.approach-section {
+    padding: 60px 0;
+    background: #f1f5f8;
+}
+
+.approach-section h2 {
+    color: #123044;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+
+/* Three-column layout */
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+
+/* Individual cards */
+
+.approach-card {
+    display: flex;
+    flex-direction: column;
+
+    background: #ffffff;
+    border: 1px solid #dfe7ec;
+    border-radius: 8px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 12px rgba(18, 48, 68, 0.05);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* Card hover animation */
+
+.approach-card:hover {
+    transform: translateY(-6px);
+    border-color: #218d99;
+
+    box-shadow: 0 10px 25px rgba(18, 48, 68, 0.12);
+}
+
+
+/* Image container and placeholder */
+
+.approach-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #e8f3f6,
+        #cbdfe8
+    );
+
+    overflow: hidden;
+}
+
+.approach-image > span {
+    color: #176b75;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* Actual images */
+
+.approach-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+.approach-card:hover .approach-image img {
+    transform: scale(1.04);
+}
+
+
+/* Card text content */
+
+.approach-content {
+    padding: 25px;
+    flex: 1;
+}
+
+
+/* Category label */
+
+.approach-content .approach-category {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    color: #176b75;
+    margin-bottom: 12px;
+}
+
+
+/* Card heading */
+
+.approach-content h3 {
+    color: #123044;
+    font-size: 23px;
+    font-weight: 600;
+
+    margin: 0 0 12px;
+}
+
+
+/* Small divider */
+
+.approach-divider {
+    display: block;
+
+    width: 35px;
+    height: 3px;
+
+    background: #218d99;
+    margin: 15px 0;
+}
+
+
+/* Description */
+
+.approach-content p {
+    color: #526779;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .approach-card,
+    .approach-image img {
+        transition: none;
+
+    }
+
+    .approach-card:hover,
+    .approach-card:hover .approach-image img {
+        transform: none;
+    }
+}

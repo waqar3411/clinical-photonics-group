@@ -18,7 +18,7 @@ This is a static, editable starter website built with plain HTML, CSS and JavaSc
 - `images/`: replace placeholders with approved photos. Update the corresponding HTML `src` or CSS `url` with the exact relative file name. For the home hero, edit the `.hero` background in `css/style.css`. For the logo, replace `images/logo/logo.svg` with an approved logo and update references if using another file extension.
 
 ## Navigation
-The header/footer are repeated in each HTML file deliberately: it makes every page work as a standalone static page without a build system or JavaScript includes. When changing navigation or header branding, apply the same change to all HTML pages (VS Code Find in Files: Ctrl+Shift+F). Keep `aria-current="page"` on only the active page link. CSS updates apply to every page automatically.
+The header/footer are repeated in each HTML file deliberately: it makes every page work as a standalone static page without a build system or JavaScript includes. When changing navigation or header branding, apply the same change to all HTML pages (VS Code Find in Files: Ctrl+Shift+F). Keep `` on only the active page link. CSS updates apply to every page automatically.
 
 ## Before publishing
 Replace all draft text, portraits, illustrations, sample publication and contact placeholders; verify university branding and permission to use images. Add any necessary privacy/accessibility information. The contact page has no working form or mail link because no verified group address or backend has been supplied. The publication search works on manually added entries, not a live publication database. Static hosting such as GitHub Pages is suitable; no site has been published.
