@@ -37,3 +37,41 @@
   .footer-bottom { flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+
+
+@media (max-width: 768px) {
+    .people-banner {
+        display: block;
+        background-image: none;
+        background-color: #123044;
+        min-height: auto;
+        padding: 0;
+    }
+
+    .people-banner::before {
+        content: "";
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+
+        background-image:
+            url("../images/banners/people-banner.jpg");
+
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .people-banner .wrap {
+        padding: 25px 20px;
+    }
+
+    .people-banner h1 {
+        font-size: 32px;
+    }
+
+    .people-banner-description {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
