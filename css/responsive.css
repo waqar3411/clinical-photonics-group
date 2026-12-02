@@ -99,9 +99,19 @@
 @media (min-width: 1600px) {
 
     .people-banner {
-        min-height: 500px;
+        min-height: 800px;
         background-size: cover;
-        background-position: center 30%;
+        background-position: center 50%;
+    }
+
+}
+
+@media (min-width: 1600px) {
+
+    .hero {
+        min-height: 600px;
+        background-size: cover;
+        background-position: center 50%;
     }
 
 }
