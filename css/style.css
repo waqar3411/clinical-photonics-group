@@ -134,6 +134,68 @@ p {
   font-size: 0.82rem;
   color: var(--muted);
 }
+
+
+.home-brand-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+}
+
+.inline-header .home-brand-group .primary-logo {
+    width: 265px;
+    height: auto;
+    max-width: none;
+}
+
+.inline-header .home-brand-group .secondary-logo {
+    width: 135px;
+    height: auto;
+    max-width: none;
+}
+
+.logo-divider {
+    display: block;
+    width: 1px;
+    height: 50px;
+    background: rgba(18, 48, 68, 0.25);
+}
+
+/* Homepage - Dual Logo Header
+
+.home-brand-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+/* Clinical Photonics Group Logo */
+
+.inline-header .home-brand-group .primary-logo {
+    width: 200px;
+    height: auto;
+    max-width: none;
+}
+
+/* Second Logo */
+
+.inline-header .home-brand-group .secondary-logo {
+    width: 130px;
+    height: auto;
+    max-width: none;
+}
+
+/* Vertical Divider */
+
+.logo-divider {
+    display: block;
+    width: 1px;
+    height: 50px;
+    background: rgba(18, 48, 68, 0.25);
+} */
+
 .site-nav {
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
@@ -2342,4 +2404,99 @@ html {
         animation: none !important;
         transition: none !important;
     }
+}
+
+/* Hide Opportunities from the top navigation */
+
+.site-nav a[href="opportunities.html"] {
+    display: none !important;
+}
+
+/* =========================================
+    RESEARCH OPPORTUNITIES AND COLLABORATION
+========================================== */
+
+.home-connect {
+    background: #27656e;
+    color: #ffffff;
+    padding: 45px 0;
+}
+
+.home-connect-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.connect-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px 45px;
+}
+
+/* Vertical divider */
+
+.connect-panel + .connect-panel {
+    border-left: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Icons */
+
+.connect-panel > i {
+    font-size: 38px;
+    color: #b5e4e8;
+    margin-bottom: 20px;
+}
+
+/* Headings */
+
+.connect-panel h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 15px;
+}
+
+/* Descriptions */
+
+.connect-panel p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #ffffff;
+    max-width: 500px;
+    margin: 0 auto 25px;
+}
+
+/* Buttons */
+
+.connect-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    color: #123044;
+
+    padding: 14px 22px;
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+
+    margin-top: auto;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.connect-button:hover {
+    background: #dcefeb;
+    color: #176b75;
+    transform: translateY(-3px);
 }
