@@ -2500,3 +2500,815 @@ html {
     color: #176b75;
     transform: translateY(-3px);
 }
+
+
+/* =========================================
+          NEWS AND PUBLICATIONS
+========================================== */
+
+.home-updates {
+    padding: 50px 0;
+    background: #ffffff;
+}
+
+.home-updates h2 {
+    color: #123044;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+
+/* Two-column layout */
+
+.updates-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+
+/* Shared card properties */
+
+.home-updates .update-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 35px;
+    min-height: 300px;
+
+    border-radius: 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    text-decoration: none;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* =========================================
+                 NEWS CARD
+========================================== */
+
+.home-updates .update-news {
+    background: linear-gradient(
+        125deg,
+        #102d40,
+        #235b68
+    );
+
+    color: #ffffff;
+    border: 1px solid #235b68;
+}
+
+
+/* =========================================
+             PUBLICATIONS CARD
+========================================== */
+
+.home-updates .update-publications {
+    background: linear-gradient(
+        125deg,
+        #f3f9fa,
+        #e2efef
+    );
+
+    color: #123044;
+    border: 1px solid #d1e5e7;
+}
+
+
+/* =========================================
+             DECORATIVE PATTERN
+========================================== */
+
+.update-card::before {
+    content: "";
+    position: absolute;
+
+    top: -110px;
+    right: -100px;
+
+    width: 280px;
+    height: 280px;
+
+    border-radius: 50%;
+
+    background: repeating-radial-gradient(
+        circle,
+        transparent 0px,
+        transparent 18px,
+        currentColor 19px,
+        transparent 20px
+    );
+
+    opacity: 0.07;
+    pointer-events: none;
+
+    transition: transform 0.5s ease;
+}
+
+.update-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================
+                  ICONS
+========================================== */
+
+.update-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 70px;
+    height: 70px;
+
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.update-icon i {
+    font-size: 32px;
+    transition: transform 0.3s ease;
+}
+
+.update-news .update-icon {
+    background: rgba(255, 255, 255, 0.10);
+    color: #a6dce1;
+}
+
+.update-publications .update-icon {
+    background: #d0e6e8;
+    color: #176b75;
+}
+
+
+/* =========================================
+                TEXT CONTENT
+========================================== */
+
+.home-updates .update-category {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    margin: 0 0 12px;
+}
+
+.update-news .update-category {
+    color: #a6dce1;
+}
+
+.update-publications .update-category {
+    color: #176b75;
+}
+
+
+/* Card titles */
+
+.home-updates .update-card h3 {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.home-updates .update-news h3 {
+    color: #ffffff;
+}
+
+.home-updates .update-publications h3 {
+    color: #123044;
+}
+
+
+/* Description */
+
+.home-updates .update-description {
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin: 0 0 30px;
+}
+
+.update-news .update-description {
+    color: #dce9ef;
+}
+
+.update-publications .update-description {
+    color: #526779;
+}
+
+
+/* =========================================
+             CARD FOOTER AND LINK
+========================================== */
+
+.update-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    padding-top: 20px;
+    margin-top: auto;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.update-news .update-card-footer {
+    color: #ffffff;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.update-publications .update-card-footer {
+    color: #176b75;
+    border-top: 1px solid #b9d5d9;
+}
+
+
+/* Circular navigation arrow */
+
+.update-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.update-news .update-arrow {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.update-publications .update-arrow {
+    background: #176b75;
+    color: #ffffff;
+}
+
+
+/* =========================================
+               HOVER ANIMATIONS
+========================================== */
+
+.home-updates .update-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 12px 30px rgba(18, 48, 68, 0.15);
+}
+
+.update-card:hover .update-icon i {
+    transform: scale(1.12);
+}
+
+.update-card:hover .update-arrow {
+    transform: rotate(12deg);
+}
+
+.update-card:hover::before {
+    transform: scale(1.15);
+}
+
+.home-updates .update-card:focus-visible {
+    outline: 3px solid #218d99;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .update-card,
+    .update-card::before,
+    .update-icon i,
+    .update-arrow {
+        transition: none;
+    }
+
+    .home-updates .update-card:hover,
+    .update-card:hover .update-icon i,
+    .update-card:hover .update-arrow,
+    .update-card:hover::before {
+        transform: none;
+    }
+}
+
+/* =========================================
+                  NEWS PAGE
+========================================== */
+
+.news-section {
+    padding: 45px 0 60px;
+    background: #ffffff;
+}
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+
+/* Individual News Card */
+
+.news-card {
+    background: #ffffff;
+    border: 1px solid #dce5e9;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(18, 48, 68, 0.05);
+
+    transition:
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.news-card:hover {
+    border-color: #b5d4d8;
+    box-shadow: 0 8px 25px rgba(18, 48, 68, 0.09);
+}
+
+
+/* =========================================
+                  NEWS PREVIEW
+========================================== */
+
+.news-preview {
+    display: grid;
+    grid-template-columns: 35% minmax(0, 1fr);
+    align-items: stretch;
+}
+
+
+/* Cover Image */
+
+.news-cover {
+    position: relative;
+    min-height: 240px;
+    overflow: hidden;
+    background: #e8f3f6;
+}
+
+.news-cover img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+.news-card:hover .news-cover img {
+    transform: scale(1.03);
+}
+
+
+/* Image Placeholder */
+
+.news-image-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+    width: 100%;
+    min-height: 240px;
+    height: 100%;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        135deg,
+        #e8f3f6,
+        #cbdfe8
+    );
+
+    color: #176b75;
+    text-align: center;
+}
+
+.news-image-placeholder i {
+    font-size: 40px;
+}
+
+.news-image-placeholder span {
+    font-size: 14px;
+}
+
+
+/* =========================================
+                NEWS INTRODUCTION
+========================================== */
+
+.news-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 35px;
+    min-width: 0;
+}
+
+
+/* Category and Date */
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.news-category {
+    background: #e2f0f2;
+    color: #176b75;
+
+    padding: 6px 12px;
+    border-radius: 4px;
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.news-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* News Headline */
+
+.news-intro h3 {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #123044;
+
+    margin: 0 0 15px;
+}
+
+
+/* Short Introduction */
+
+.news-intro p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #526779;
+
+    margin: 0;
+}
+
+
+/* =========================================
+             EXPANDABLE NEWS BUTTON
+========================================== */
+
+.news-details {
+    padding: 0;
+    border: none;
+}
+
+.news-details > .news-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    gap: 12px;
+    padding: 16px 25px;
+    box-sizing: border-box;
+
+    background: #f1f5f8;
+    color: #176b75;
+
+    border-top: 1px solid #dce5e9;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    list-style: none;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+
+/* Remove Default Dropdown Marker */
+
+.news-toggle::-webkit-details-marker {
+    display: none;
+}
+
+.news-toggle::marker {
+    content: "";
+}
+
+
+/* Button Hover */
+
+.news-details > .news-toggle:hover {
+    background: #176b75;
+    color: #ffffff;
+}
+
+.news-toggle:focus-visible {
+    outline: 2px solid #218d99;
+    outline-offset: -4px;
+}
+
+
+/* Change Button Text When Expanded */
+
+.news-close-label {
+    display: none;
+}
+
+.news-details[open] .news-read-label {
+    display: none;
+}
+
+.news-details[open] .news-close-label {
+    display: inline;
+}
+
+
+/* Rotate Dropdown Arrow */
+
+.news-toggle i {
+    transition: transform 0.3s ease;
+}
+
+.news-details[open] .news-toggle i {
+    transform: rotate(180deg);
+}
+
+.news-details[open] > .news-toggle {
+    background: #176b75;
+    color: #ffffff;
+}
+
+
+/* =========================================
+              EXPANDED NEWS CONTENT
+========================================== */
+
+.news-expanded {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(0, 1fr);
+
+    align-items: start;
+    gap: 40px;
+
+    padding: 40px;
+    background: #f8fafb;
+
+    border-top: 1px solid #dce5e9;
+}
+
+
+/* Full Article Text */
+
+.news-full-text h3 {
+    font-size: 25px;
+    color: #123044;
+    margin: 0 0 15px;
+}
+
+.news-full-text p {
+    color: #526779;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0 0 18px;
+}
+
+.news-full-text .divider {
+    margin-bottom: 25px;
+}
+
+
+/* Additional Photograph */
+
+.news-full-image {
+    margin: 0;
+    min-width: 0;
+}
+
+.news-full-image img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    max-height: 450px;
+    object-fit: contain;
+
+    border-radius: 8px;
+}
+
+.news-full-image .news-image-placeholder {
+    aspect-ratio: 4 / 3;
+    height: auto;
+    min-height: 0;
+    border-radius: 8px;
+}
+
+
+/* Photograph Caption */
+
+.news-full-image figcaption {
+    margin-top: 12px;
+
+    font-size: 13px;
+    font-style: italic;
+    color: #64748b;
+    text-align: center;
+}
+
+
+/* Opening Animation */
+
+.news-details[open] .news-expanded {
+    animation: newsReveal 0.4s ease-out;
+}
+
+@keyframes newsReveal {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .news-section *,
+    .news-section *::before,
+    .news-section *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .news-card:hover .news-cover img {
+        transform: none;
+    }
+}
+
+/* =========================================
+               CONTACT MAP PANEL
+========================================== */
+
+.contact-map-panel {
+    width: 100%;
+    background: #ffffff;
+
+    border: 1px solid #dce5e9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    box-shadow: 0 5px 20px rgba(18, 48, 68, 0.08);
+}
+
+
+/* Map Header */
+
+.contact-map-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 22px 25px;
+
+    background: linear-gradient(
+        110deg,
+        #123044,
+        #235b68
+    );
+}
+
+.contact-map-header h2 {
+    color: #ffffff;
+    font-size: 22px;
+    margin: 0;
+}
+
+.contact-map-header i {
+    color: #83d9e3;
+    font-size: 24px;
+}
+
+
+/* Google Maps Container */
+
+.contact-map-container {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.contact-map-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* Location Information */
+
+.contact-map-footer {
+    padding: 25px;
+    background: #f8fafb;
+}
+
+.contact-map-footer h3 {
+    color: #123044;
+    font-size: 19px;
+    margin: 0 0 10px;
+}
+
+.contact-map-footer p {
+    color: #526779;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 20px;
+}
+
+
+/* Get Directions Button */
+
+.contact-directions-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: #176b75;
+    color: #ffffff;
+
+    padding: 13px 20px;
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: background-color 0.3s ease;
+}
+
+.contact-directions-btn:hover {
+    background: #123044;
+    color: #ffffff;
+}
+
+.contact-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 0.9fr)
+        minmax(0, 1.1fr);
+
+    gap: 60px;
+    align-items: start;
+}

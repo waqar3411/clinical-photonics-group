@@ -20,47 +20,89 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="topbar">
-        <div class="wrap topbar-inner">
-          <span>Atlantic Technological University · Sligo, Ireland</span
-          ><a href="contact.html"
-            >Get in touch <span aria-hidden="true">↗</span></a
-          >
-        </div>
-      </div>
+    <header class="site-header inline-header">
       <div class="wrap brand-row">
-        <a class="brand" href="index.html"
-          ><img src="images/logo/logo_.png" alt="" width="64" height="64" />
-          <!-- <span -->
-          <!-- ><strong>Clinical Photonics Group</strong -->
-          <!-- ><small -->
-          <!-- >Research at the interface of light and medicine</small -->
-          <!-- ></span -->
-        </a>
+        <!-- Website Logo -->
+
+        <div class="home-brand-group">
+          <!-- Clinical Photonics Group Logo -->
+
+          <a class="brand" href="index.html">
+            <img
+              src="images/logo/logo_.png"
+              class="primary-logo"
+              alt="Clinical Photonics Group"
+            />
+          </a>
+
+          <!-- Vertical Divider -->
+
+          <span class="logo-divider" aria-hidden="true"></span>
+
+          <!-- Second Logo -->
+
+          <a
+            class="brand"
+            href="https://www.atu.ie/"
+            target="_blank"
+            rel="noopener"
+          >
+            <img
+              src="images/logo/ATU.jpeg"
+              class="secondary-logo"
+              alt="Atlantic Technological University"
+            />
+          </a>
+        </div>
+
+        <!-- <a class="brand" href="index.html">
+          <img src="images/logo/logo_.png" alt="Clinical Photonics Group" />
+        </a> -->
+
+        <!-- Mobile Menu Button -->
+
         <button
           class="menu-toggle"
+          type="button"
           aria-controls="main-nav"
           aria-expanded="false"
           hidden
         >
-          <span aria-hidden="true">☰</span> Menu
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+          <span>Menu</span>
         </button>
+
+        <!-- Navigation Menu -->
+
+        <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+          <div class="nav-inner">
+            <a href="index.html">
+              <i class="fa-solid fa-house" aria-hidden="true"></i>
+              <span>Home</span>
+            </a>
+
+            <a href="research.html">
+              <i class="fa-solid fa-microscope" aria-hidden="true"></i>
+              <span>Research</span>
+            </a>
+
+            <a href="people.html">
+              <i class="fa-solid fa-users" aria-hidden="true"></i>
+              <span>People</span>
+            </a>
+
+            <a href="opportunities.html">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              <span>Opportunities</span>
+            </a>
+
+            <a href="contact.html">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              <span>Contact</span>
+            </a>
+          </div>
+        </nav>
       </div>
-      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
-        <div class="wrap nav-inner">
-          <a href="index.html">Home</a>
-          <!-- <a href="about.html">About</a> -->
-          <a href="research.html">Research</a>
-          <!-- <a href="projects.html">Projects</a> -->
-          <a href="people.html">People</a>
-          <!-- <a href="publications.html" >Publications</a> -->
-          <!-- <a href="facilities.html">Facilities</a> -->
-          <!-- <a href="news.html">News</a> -->
-          <a href="opportunities.html">Opportunities</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </nav>
     </header>
     <main id="main">
       <section class="page-banner">
@@ -78,7 +120,7 @@
         <div class="wrap">
           <h2>Publication list</h2>
           <span class="divider" aria-hidden="true"></span>
-          <div class="filter-bar">
+          <!-- <div class="filter-bar">
             <label for="publication-search">Search publications</label
             ><input
               id="publication-search"
@@ -90,12 +132,211 @@
           <p id="publication-help" class="draft-note">
             Example citation format only — replace with verified publications.
           </p>
-          <div id="publication-list">
-            <article class="publication">
-              <p class="eyebrow">Year · Journal article</p>
-              <h3>Publication title</h3>
-              <p>Author names. Journal or conference, volume, pages.</p>
-              <p>DOI: add verified link.</p>
+          <span class="divider" aria-hidden="true"></span> -->
+
+          <div class="selected-publications">
+            <!-- Patent - Multispectral Fluorescence -->
+
+            <!-- <article class="profile-publication">
+              <h3>
+                <a
+                  href="https://patents.google.com/patent/US11747205B2/en"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Noninvasive, multispectral-fluorescence characterization of
+                  biological tissues with machine/deep learning
+                </a>
+              </h3>
+
+              <p class="publication-authors">
+                <strong>Karina Litvinova</strong>
+              </p>
+
+              <p class="publication-venue">
+                United States Patent US11747205B2, Deep Smart Light Ltd.
+                Published in 2020, granted in 2023.
+              </p>
+
+              <div class="publication-links">
+                <a
+                  href="https://patents.google.com/patent/US11747205B2/en"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Patent
+                </a>
+
+                <a
+                  href="https://patents.google.com/patent/US20200268252A1/en"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Patent Application
+                </a>
+              </div>
+            </article> -->
+            <!-- Publication 1 - CLEO 2026 -->
+
+            <article class="profile-publication">
+              <h3>
+                <a
+                  href="https://doi.org/10.1364/CLEO_AT.2026.ATH3A.2"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Intraoperative Assessment of Deep Myocardial Viability Using
+                  Fiber-Based Multispectral Excitation
+                </a>
+              </h3>
+
+              <p class="publication-authors">
+                <strong>Karina Litvinova</strong>
+              </p>
+
+              <p class="publication-venue">
+                CLEO: Applications and Technology, Optica Publishing Group, Long
+                Beach, California, USA, Paper ATH3A.2, 2026.
+              </p>
+
+              <div class="publication-links">
+                <a
+                  href="https://doi.org/10.1364/CLEO_AT.2026.ATH3A.2"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Paper
+                </a>
+              </div>
+            </article>
+
+            <!-- Publication 2 - JIOHS 2021 -->
+
+            <article class="profile-publication">
+              <h3>
+                <a
+                  href="https://doi.org/10.1142/S1793545821500012"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Assessment of myocardial viability using a minimally invasive
+                  laser Doppler flowmetry on pig model
+                </a>
+              </h3>
+
+              <p class="publication-authors">
+                <strong>Karina Litvinova</strong>, Berthold Stegemann, Francisco
+                Leyva
+              </p>
+
+              <p class="publication-venue">
+                Journal of Innovative Optical Health Sciences, Vol. 14, No. 2,
+                Article 2150001, 2021.
+              </p>
+
+              <div class="publication-links">
+                <a
+                  href="https://doi.org/10.1142/S1793545821500012"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Paper
+                </a>
+
+                <a
+                  href="https://publications.aston.ac.uk/id/eprint/42066/1/s1793545821500012.pdf"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  PDF
+                </a>
+              </div>
+            </article>
+
+            <!-- Publication 3 - Biomedical Optics Express 2020 -->
+
+            <article class="profile-publication">
+              <h3>
+                <a
+                  href="https://doi.org/10.1364/BOE.400504"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Autofluorescence guided welding of heart tissue by laser pulse
+                  bursts at 1550 nm
+                </a>
+              </h3>
+
+              <p class="publication-authors">
+                <strong>Karina Litvinova</strong>, Maria Chernysheva, Berthold
+                Stegemann, Francisco Leyva
+              </p>
+
+              <p class="publication-venue">
+                Biomedical Optics Express, Vol. 11, No. 11, pp. 6271–6280, 2020.
+              </p>
+
+              <div class="publication-links">
+                <a
+                  href="https://doi.org/10.1364/BOE.400504"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Paper
+                </a>
+
+                <a
+                  href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7687929/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Full Text
+                </a>
+              </div>
+            </article>
+
+            <!-- Publication 4 - Redox Biology, Online 2020 -->
+
+            <article class="profile-publication">
+              <h3>
+                <a
+                  href="https://doi.org/10.1016/j.redox.2020.101814"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Hydrogen sulfide releasing molecule MZe786 inhibits soluble
+                  Flt-1 and prevents preeclampsia in a refined RUPP mouse model
+                </a>
+              </h3>
+
+              <p class="publication-authors">
+                Jaimy Saif, Shakil Ahmad, Homira Rezai,
+                <strong>Karina Litvinova</strong>, Anna Sparatore, Faisal A.
+                Alzahrani, Keqing Wang, Asif Ahmed
+              </p>
+
+              <p class="publication-venue">
+                Redox Biology, Vol. 38, Article 101814, 2021. Published online
+                November 2020.
+              </p>
+
+              <div class="publication-links">
+                <a
+                  href="https://doi.org/10.1016/j.redox.2020.101814"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Paper
+                </a>
+
+                <a
+                  href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7744945/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Full Text
+                </a>
+              </div>
             </article>
           </div>
           <p id="publication-empty" hidden role="status">
