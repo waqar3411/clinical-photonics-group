@@ -23,4 +23,3 @@ The header/footer are repeated in each HTML file deliberately: it makes every pa
 ## Before publishing
 Replace all draft text, portraits, illustrations, sample publication and contact placeholders; verify university branding and permission to use images. Add any necessary privacy/accessibility information. The contact page has no working form or mail link because no verified group address or backend has been supplied. The publication search works on manually added entries, not a live publication database. Static hosting such as GitHub Pages is suitable; no site has been published.
 
-Design direction: image-led research tiles inspired by https://greengroupresearch.org/; this is an original starter, not a copy of that site's code or assets.
